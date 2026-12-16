@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d18">
+    <title>Rectangular Flare Cluster</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script defer src="data/sample-data.js"></script>
+    <script defer src="js/math-mapper.js"></script>
+    <script defer src="js/renderer-2d.js"></script>
+    <script defer src="js/renderer-3d.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <main class="studio">
+      <aside class="sidebar">
+        <a class="brand" href="./">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>FLARE<span class="brand-light">/CLUSTER</span></span>
+        </a>
+        <p class="eyebrow">VISUALIZATION STUDIO</p>
+        <h1>Shape the signal.</h1>
+        <p class="intro">Explore hierarchical networks projected into bounded space.</p>
+
+        <section class="control-group" aria-labelledby="engine-title">
+          <h2 id="engine-title">Render engine</h2>
+          <div class="segmented" role="group" aria-label="Render engine">
+            <button type="button" class="segment is-active" data-engine="2d" aria-pressed="true">2D Canvas</button>
+            <button type="button" class="segment" data-engine="3d" aria-pressed="false">3D WebGL</button>
+          </div>
+        </section>
+
+        <section class="control-group">
+          <label for="projection">Boundary</label>
+          <select id="projection">
+            <option value="rect">Rectangle</option>
+            <option value="squircle">Rounded rectangle</option>
+          </select>
+        </section>
+
+        <section class="control-group">
+          <label for="topology">Link routing</label>
+          <select id="topology">
+            <option value="curved">Curved</option>
+            <option value="orthogonal">Orthogonal</option>
+          </select>
+        </section>
+
+        <section class="control-group">
+          <label for="aspect">Aspect ratio</label>
+          <select id="aspect">
+            <option value="1.6">16:10</option>
+            <option value="1.7778">16:9</option>
+            <option value="1.3333">4:3</option>
+            <option value="1">1:1</option>
+          </select>
+        </section>
+
+        <section class="control-group">
+          <div class="range-heading">
+            <label for="clusters">Primary branches</label>
+            <output id="clusters-value" for="clusters">8</output>
+          </div>
+          <input id="clusters" type="range" min="3" max="16" value="8">
+        </section>
+
+        <section class="control-group">
+          <div class="range-heading">
+            <label for="depth">Hierarchy depth</label>
+            <output id="depth-value" for="depth">4</output>
+          </div>
+          <input id="depth" type="range" min="2" max="6" value="4">
+        </section>
+
+        <section class="control-group" id="elevation-control" hidden>
+          <label for="elevation">3D elevation</label>
+          <select id="elevation">
+            <option value="pyramid">Pyramid</option>
+            <option value="vortex">Vortex well</option>
+            <option value="terrain">Terrain waves</option>
+          </select>
+        </section>
+
+        <button id="export" class="export-button" type="button">Download PNG <span aria-hidden="true">↗</span></button>
+        <p id="status" class="status" role="status">Ready · Drag the core to reposition</p>
+        <footer>RECTANGULAR FLARE CLUSTER <span>·</span> MIT LICENSE</footer>
+      </aside>
+
+      <section class="workspace" aria-label="Visualization workspace">
+        <header class="workspace-header">
+          <div><span class="live-dot"></span> LIVE PREVIEW</div>
+          <span id="mode-label">2D / RECTANGLE</span>
+        </header>
+        <div class="viewport">
+          <canvas id="canvas-2d" aria-label="2D flare cluster visualization"></canvas>
+          <div id="canvas-3d" aria-label="Interactive 3D flare cluster visualization" hidden></div>
+          <div class="viewport-caption"><span>HIERARCHICAL NETWORK</span><span>DRAG CORE · SCROLL TO ZOOM</span></div>
+        </div>
+        <div class="workspace-note">
+          <span><i class="legend-core"></i> Core node</span>
+          <span><i class="legend-link"></i> Cluster links</span>
+          <span class="note-right">GENERATED SAMPLE DATA</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
