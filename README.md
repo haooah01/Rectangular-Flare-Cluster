@@ -3,6 +3,6 @@ A spatio-temporal data visualization engine mapping radial flare clusters into b
 
 ---
 
-<img width="696" height="800" alt="image" src="https://github.com/user-attachments/assets/325d7c4f-9f1f-48c5-8084-da5e0fddf7cf" />
-<img width="640" height="801" alt="image" src="https://github.com/user-attachments/assets/34487ca8-864f-471d-ab77-497e550ed6f7" />
-<img width="602" height="338" alt="image" src="https://github.com/user-attachments/assets/67b00917-22de-4280-8d8b-1f46ba4aa47c" />
+<img width="1257" height="733" alt="image" src="https://github.com/user-attachments/assets/0868638d-bbd7-4414-baf3-0d4110d0ed0c" />
+<img width="1267" height="798" alt="image" src="https://github.com/user-attachments/assets/a0106d85-a463-45a2-bd97-f3d379bac9e6" />
+<img width="1222" height="325" alt="image" src="https://github.com/user-attachments/assets/768bc77b-40ea-4ad5-bac6-23c8c8407822" />
